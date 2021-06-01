@@ -13,6 +13,12 @@ export default function Menu({ menuOpen, setMenuOpen }) {
           <Link to="/services">Services</Link>
         </li>
         <li onClick={()=>setMenuOpen(false)}>
+          <Link to="/booking">Booking</Link>
+        </li>
+        <li onClick={()=>setMenuOpen(false)}>
+          <Link to="/dashboard">Dashboard</Link>
+        </li>
+        <li onClick={()=>setMenuOpen(false)}>
           <Link to="/contacts">Contact US</Link>
         </li>
       </ul>
