@@ -1,9 +1,47 @@
 .contacts {
-    background-color: lightgray;
-    display: flex;
+    background-color:#3CF604 ;
     justify-content: center;
     align-items: center;
     font-size: 60px;
     font-weight: 800;
+   
+
+        h2 {
+            font-family: 'Roboto', sans-serif;
+            font-size: 32px;
+            font-weight: bold;
+            text-align: center;
+            margin-top: 60px;
+            color: #091C04 ;
+            
+            
+        }
+        h3 {
+            font-family: 'Roboto', sans-serif;
+            font-size: 28px;
+            font-weight: bold;
+            color: #21301D ;
+        }
+        p {
+            font-size: 15px;
+            line-height: 24px;
+            font-family: 'Roboto', sans-serif;
+            color: #3A4038 ;
+            margin-top: 30px;
+            font-weight: 500;
+            text-align: justify;
+            
+        }
+
+        .Content_Space {
+            margin-top: 40px;
+        }
+
+        
+
+        
+       
+
+
 }
  
