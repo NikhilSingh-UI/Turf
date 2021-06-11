@@ -23,26 +23,34 @@ const Contacts = () => {
     const nameHandler = (event) => {
         setName(event.target.value);
         setError(false);
+        setSub(false);
     }
 
     const emailHandler = (event) => {
         setEmail(event.target.value);
         setError(false);
+        setSub(false);
     }
 
     const subjectHandler = (event) => {
         setSubject(event.target.value);
         setError(false);
+        setSub(false);
     }
 
     const msgHandler = (event) => {
         setMsg(event.target.value);
         setError(false);
+        setSub(false);
     }
 
     const submitHandler = () => {
         if(name&&email&&subject&&msg) {
             setSub(true);
+            setName("");
+            setEmail("");
+            setMsg("");
+            setSubject("");
         }
         else {
             setError(true);
